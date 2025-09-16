@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="lb22002-ejercicio2b.css" ?>
+
+<!--lb22002-ejercicio2b.xml-->
+
+<pais nombre="el salvador" continente="américa" poblacion="6.5 millones">
+  <monedas tipo="oficial">dolar</monedas>
+  <idiomas principal="español" otros="nahuatl"/>
+  <departamento id="2" nombre="san miguel" zona="oriental">
+    <codigotelefonico tipo="fijo">1122</codigotelefonico>
+    <clima>cálido</clima>
+  </departamento>
+</pais>

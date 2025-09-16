@@ -1,0 +1,30 @@
+fichero {
+  display: block;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f7;
+  padding: 15px;
+  border: 2px solid #7f8c8d;
+  margin: 10px;
+}
+
+ficha {
+  display: block;
+  border: 1px solid #95a5a6;
+  background-color: #ecf0f1;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+nombre, apellido {
+  display: block;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+direccion, telefono, email, website {
+  display: block;
+  margin: 3px 0;
+  color: #34495e;
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<?xml-stylesheet type="text/css" href="lb22002-ejercicio2a.css" ?>
+
+<!--lb22002-ejercicio2a.xml -->
+
+<pais nombre="el salvador">
+<monedas>dolar</monedas>
+<idiomas>español</idiomas>
+<departamento id="2" nombre="san miguel">
+<codigotelefonico>1122</codigotelefonico>
+</departamento>
+</pais>

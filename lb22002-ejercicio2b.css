@@ -1,0 +1,41 @@
+pais {
+  display: block;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fefefe;
+  border: 2px solid #27ae60;
+  padding: 15px;
+  margin: 10px;
+}
+
+monedas {
+  display: block;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+idiomas {
+  display: block;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+departamento {
+  display: block;
+  border: 1px dashed #16a085;
+  background-color: #e8f8f5;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+codigotelefonico {
+  display: block;
+  font-style: italic;
+  color: #1abc9c;
+  margin-bottom: 5px;
+}
+
+clima {
+  display: block;
+  color: #7f8c8d;
+}

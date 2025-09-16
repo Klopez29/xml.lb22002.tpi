@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<?xml-stylesheet type="text/css" href="lb22002-ejemplo2.css" ?>
+
+<!--ejemplo2.xml lb22002 -->
+<pais nombre="el salvador">
+<departamento id="1" nombre="san salvador">
+<cabecera>San salvador</cabecera>
+<habitantes>1,700,000</habitantes>
+<altura>45 msnm</altura>
+</departamento>
+</pais>

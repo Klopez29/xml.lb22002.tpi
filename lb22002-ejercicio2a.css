@@ -1,0 +1,30 @@
+pais {
+  display: block;
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  border: 2px solid #3498db;
+  padding: 15px;
+  margin: 10px;
+}
+
+monedas, idiomas {
+  display: block;
+  margin: 5px 0;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+departamento {
+  display: block;
+  border: 1px dashed #2980b9;
+  background-color: #d6eaf8;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+codigotelefonico {
+  display: block;
+  color: #1a5276;
+  font-style: italic;
+  margin-top: 5px;
+}

@@ -1,0 +1,23 @@
+fichero {
+  display: block;
+  font-family: Verdana, sans-serif;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border: 2px solid #bdc3c7;
+  margin: 10px;
+}
+
+ficha {
+  display: block;
+  border: 1px solid #7f8c8d;
+  background-color: #ecf0f1;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+dui, isss, afp {
+  display: block;
+  margin: 5px 0;
+  font-weight: bold;
+  color: #2c3e50;
+}

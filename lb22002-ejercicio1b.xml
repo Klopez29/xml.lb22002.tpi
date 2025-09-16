@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="lb22002-ejercicio1b.css" ?>
+
+<!-- lb22002-ejercicio1b -->
+<fichero>
+
+<ficha id="1" fechaingreso="1/11/2025">
+
+<dui>123456789-0</dui>
+<isss>1234567890</isss>
+<afp>0987654321</afp>
+
+</ficha>
+
+</fichero>
+
